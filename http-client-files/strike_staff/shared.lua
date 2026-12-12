@@ -16,29 +16,29 @@ config = {
 
 
 
+  -- cargos (iguais ao painel F7): Helper < MOD < Admin < Coordenador < Diretor < Console (CEO / Fundador)
   acl = {
-    ['noclip'] = {'Support', 'Administrativo', 'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['teleport'] = {'Support', 'Administrativo', 'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['pull'] = {'Support', 'Administrativo', 'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['gv'] = {'Administrativo', 'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['heart'] = {'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['skin'] = {'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['destroy'] = {'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['repair'] = {'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['destroyprox'] = {'Support', 'Administrativo', 'Staff', 'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['armor'] = {'Coordinator', 'Diretor', 'Console'},
-    ['travar'] = {'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['holdelement'] = {'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['cv'] = {'Manager', 'Coordinator', 'Diretor', 'Console'},
+    ['noclip'] = {'Helper', 'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['teleport'] = {'Helper', 'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['pull'] = {'Helper', 'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['holdelement'] = {'Helper', 'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['pro'] = {'Helper', 'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['destroy'] = {'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['destroyprox'] = {'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['kick'] = {'MOD', 'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['heart'] = {'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['armor'] = {'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['repair'] = {'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['fixprox'] = {'Admin', 'Coordenador', 'Diretor', 'Console'},
+    ['travar'] = {'Coordenador', 'Diretor', 'Console'},
+    ['cv'] = {'Coordenador', 'Diretor', 'Console'},
+    ['skin'] = {'Coordenador', 'Diretor', 'Console'},
+    ['gv'] = {'Coordenador', 'Diretor', 'Console'},
+    ['blindar'] = {'Coordenador', 'Diretor', 'Console'},
+    ['fuel'] = {'Coordenador', 'Diretor', 'Console'},
     ['setfome'] = {'Diretor', 'Console'},
     ['setsono'] = {'Diretor', 'Console'},
-    ['fixprox'] = {'Head Staff', 'Manager', 'Coordinator', 'Diretor', 'Console'},
-    ['blindar'] = {'Diretor', 'Console'},
-    ['fuel'] = {'Diretor', 'Console'},
-    ['kick'] = {'Diretor', 'Console'},
-    ['pro'] = {'Manager', 'Diretor', 'Console'},
 },
-
     commands = {
         ['teleport'] = 'tp', -- Dar tp (argumentos: ID)
         ['pull'] = 'puxar', -- Puxar jogador (argumentos: ID)
