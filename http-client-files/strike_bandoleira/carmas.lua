@@ -128,7 +128,7 @@ addEventHandler("onClientPreRender",root,function()
 		local ox,oy = math.cos(rot+2.4)*0.22,-math.sin(rot+2.4)*0.22
 		local alpha = getElementAlpha(k)
 		-- Strike: em atendimento (modo staff) a skin muda e a arma ficava boiando fora do corpo: nao mostra
-		local emStaff = getElementData(k, "onProt")
+		local emStaff = getElementData(k, "onProt") or getElementData(k, "MeloSCR:Fly")   -- fly da staff tambem (a arma ficava boiando atras)
 		-- Strike: cada jogador escolhe no F4 (Interface > Arma no corpo): peito, costas ou remover
 		local pos = getElementData(k, "armaPos")
 		if pos == "off" then emStaff = true end   -- mesmo efeito: some e nao cria
@@ -136,8 +136,12 @@ addEventHandler("onClientPreRender",root,function()
 			if q == wep or emStaff then
 				destruirArma(k,q)
 			elseif pos == "costas" then
+				setElementDimension(w, getElementDimension(k))
+				setElementInterior(w, getElementInterior(k))
 				setElementAlpha(w,alpha)   -- posição vem do osso (onClientPedsProcessed, lá embaixo)
 			else
+				setElementDimension(w, getElementDimension(k))
+				setElementInterior(w, getElementInterior(k))
 				setElementRotation(w,0,70,getPedRotation(k)+90)
 				setElementAlpha(w,alpha)
 				if q==2 then
